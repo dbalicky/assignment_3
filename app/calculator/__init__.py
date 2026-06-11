@@ -1,4 +1,4 @@
-from app.operations import add, sub, mult, div
+from app.operations import Operations as ops
 
 def calculator():
     print("Welcome to the Calculator REPL. Type 'exit' to quit")
@@ -19,14 +19,14 @@ def calculator():
             continue
 
         if op == "add" or op == "addition":
-            r = add(n1, n2)     
+            r = ops.add(n1, n2)     
         elif op == "sub" or op == "subtract" or op == "subtraction":
-            r = sub(n1, n2) 
+            r = ops.sub(n1, n2) 
         elif op == "multiply" or op == "multiplication":
-            r = mult(n1, n2) 
+            r = ops.mult(n1, n2) 
         elif op == "divide" or op == "division":
             try:
-                r = div(n1, n2)
+                r = ops.div(n1, n2)
             except ValueError as e:
                 print(e)
                 continue
